@@ -1,0 +1,6 @@
+pki/*.key
+pki/*.srl
+.venv/
+__pycache__/
+.pytest_cache/
+ledger/data/
